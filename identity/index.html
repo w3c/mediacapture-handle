@@ -254,7 +254,7 @@
       </p>
       <ol>
         <li>Reading the current value returned by {{MediaStreamTrack/getCaptureHandle}}.</li>
-        <li>Registering an {{EventListener}} at {{MediaStreamTrack/oncapturehandlechange}}.</li>
+        <li>Setting the {{MediaStreamTrack/oncapturehandlechange}} event handler.</li>
       </ol>
       <section id="capture-handle">
         <h3><dfn>CaptureHandle</dfn></h3>
@@ -306,7 +306,7 @@
             There is no consensus yet on whether {{MediaStreamTrack/getCaptureHandle}} belongs on
             {{MediaStreamTrack}} or on a dedicated controller object that is neither
             <a data-cite="GETUSERMEDIA#track-clone">clonable</a> nor
-            <a href="https://w3c.github.io/mediacapture-extensions/#transferable-mediastreamtrack"
+            <a href="https://w3c.github.io/mediacapture-main/#transferable-mediastreamtrack"
               >transferable</a
             >, to separate messaging affecting all tracks from consumption of a single track. This
             is under discussion in
@@ -388,7 +388,7 @@
         <section id="oncapturehandlechange">
           <h4><dfn>oncapturehandlechange</dfn></h4>
           <p>
-            {{MediaStreamTrack}} is extended with an {{EventListener}} called
+            {{MediaStreamTrack}} is extended with an {{EventHandler}} attribute called
             {{oncapturehandlechange}}.
           </p>
           <pre class="idl">
